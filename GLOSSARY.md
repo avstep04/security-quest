@@ -312,3 +312,38 @@ Every tool, command and function I've learned in Security Quest, with the day I 
 | `check_needs_rehash()` | Hash uses outdated settings? | Day 14 |
 | `time_cost` / `memory_cost` / `parallelism` | Argon2 parameters | Day 14 |
 | RFC 9106 | Argon2 standard | Day 14 |
+| Package / `__init__.py` | Importable folder / its marker file | Day 15 |
+| `__version__` | Package version string | Day 15 |
+| `__main__.py` / `python -m seckit` | Run a package as a program | Day 15 |
+| `pyproject.toml` | Project settings and dependencies | Day 15 |
+| `[project.scripts]` | Create a terminal command | Day 15 |
+| Virtual environment / `python -m venv .venv` | Per-project packages | Day 15 |
+| `.venv\Scripts\Activate.ps1` | Turn the venv on | Day 15 |
+| `Set-ExecutionPolicy ... RemoteSigned` | Allow my own scripts | Day 15 |
+| `Get-ExecutionPolicy -List` | Show execution policies | Day 15 |
+| `pip install -e ".[dev]"` | Editable install with extras | Day 15 |
+| Subcommands / `add_subparsers()` | One command, many actions | Day 15 |
+| `set_defaults(func=...)` | Handler per subcommand | Day 15 |
+| `action="version"` | `--version` flag | Day 15 |
+| Exit codes | 0 OK, 1 found, 2 refused | Day 15 |
+| `raise` | Create an error on purpose | Day 15 |
+| `PermissionError` | "Not allowed" error | Day 15 |
+| Chained comparison | `a <= b <= c` | Day 15 |
+| `e.strerror` | Plain-English OS error reason | Day 15 |
+| `CaseInsensitiveDict` | Case-blind dictionary keys | Day 15 |
+| `*` unpacking in a tuple | Spread values into a tuple | Day 15 |
+| Docstring | Built-in description | Day 15 |
+| pytest / `pytest -v` | Test runner / verbose | Day 15 |
+| `assert` | Test check | Day 15 |
+| `pytest.raises()` | Expect an error | Day 15 |
+| `@pytest.mark.parametrize` | One test, many inputs | Day 15 |
+| `tmp_path` / `capsys` | Temp folder / captured output | Day 15 |
+| Port 0 | OS picks a free port | Day 15 |
+| Regression test | Stops a fixed bug returning | Day 15 |
+| Library vs CLI separation | Logic returns, CLI prints | Day 15 |
+| Tab completion | Auto-finish names | Day 15 |
+| `New-Item` / `-ItemType Directory` | Create files / folder | Day 15 |
+| `cls` | Clear terminal | Day 15 |
+| Ports 135 / 445 | Windows RPC / SMB | Day 15 |
+| MIT License | Permissive open-source license | Day 15 |
+| Pinned repositories | Featured profile repos | Day 15 |
