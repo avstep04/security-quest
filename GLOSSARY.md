@@ -347,3 +347,19 @@ Every tool, command and function I've learned in Security Quest, with the day I 
 | Ports 135 / 445 | Windows RPC / SMB | Day 15 |
 | MIT License | Permissive open-source license | Day 15 |
 | Pinned repositories | Featured profile repos | Day 15 |
+| OverTheWire Bandit | Linux wargame over SSH | Day 16 |
+| `ssh user@host` | Remote login | Day 16 |
+| `-p 2220` (ssh) | Non-standard SSH port | Day 16 |
+| Host key / fingerprint | Server's unique SSH ID | Day 16 |
+| Trust on first use (TOFU) | Trust once, warn on change | Day 16 |
+| `known_hosts` | Saved server fingerprints | Day 16 |
+| `exit` | Log out of a remote shell | Day 16 |
+| `user@host:~$` | Linux prompt | Day 16 |
+| `read` | Read input into a variable | Day 16 |
+| `-` as a filename | Standard input | Day 16 |
+| `--` | End of options | Day 16 |
+| Quoting `"..."` | Keep spaces in one argument | Day 16 |
+| `\ ` (backslash-space) | Escape a space | Day 16 |
+| Hidden file (dotfile) | Name starts with `.` | Day 16 |
+| `ls -la` | Long listing incl. hidden files | Day 16 |
+| `.` / `..` | This folder / parent folder | Day 16 |
