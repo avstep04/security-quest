@@ -363,3 +363,28 @@ Every tool, command and function I've learned in Security Quest, with the day I 
 | Hidden file (dotfile) | Name starts with `.` | Day 16 |
 | `ls -la` | Long listing incl. hidden files | Day 16 |
 | `.` / `..` | This folder / parent folder | Day 16 |
+| `file <path>` | Identify a file's type | Day 17 |
+| `*` (wildcard) | Match every file name | Day 17 |
+| `reset` | Fix a garbled terminal | Day 17 |
+| `find <folder>` | Search folders recursively | Day 17 |
+| `-type f` | Regular files only | Day 17 |
+| `-size 1033c` | Exact size in bytes | Day 17 |
+| `!` / `-executable` | Not / executable | Day 17 |
+| `-user` / `-group` | Filter by owner / group | Day 17 |
+| `find /` | Search the whole system | Day 17 |
+| `2>/dev/null` | Discard error messages | Day 17 |
+| `/dev/null` | Black-hole file | Day 17 |
+| `/tmp` | Shared writable folder | Day 17 |
+| `mktemp -d` | Private scratch folder | Day 17 |
+| `scp -P` | Copy files over SSH | Day 17 |
+| `wc -c` | Count bytes | Day 17 |
+| `python3` | Python on Linux | Day 17 |
+| `os.walk()` | Walk every folder | Day 17 |
+| `os.path.join()` | Build a path | Day 17 |
+| `os.path.getsize()` | File size in bytes | Day 17 |
+| `os.access(path, os.X_OK)` | Is it executable? | Day 17 |
+| `os.stat().st_uid` / `.st_gid` | Owner / group IDs | Day 17 |
+| `pwd` / `grp` modules | User / group names (Linux) | Day 17 |
+| `yield` / generator | Return results one at a time | Day 17 |
+| `print(..., file=sys.stderr)` | Print to error output | Day 17 |
+| `sys.platform` | Current OS | Day 17 |
