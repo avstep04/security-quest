@@ -29,7 +29,7 @@ To run it on the Bandit server: make a scratch folder with `mktemp -d`, copy the
 | Check | Result |
 |---|---|
 | Copied to the server with `scp -P 2220` | ✅ (first copy was 0 bytes because the file wasn't saved, caught with `wc -c`) |
-| `python3 find_files.py inhere --size 1033 --not-executable --text` | ✅ Same single file as `find` |
+| `python3 find_files.py inhere --size 1033 --not-executable --text` | ✅ `inhere/maybehere07/.file2`, the same single file as `find` |
 
 Takeaway: you don't need a file's name to find it. Type, size and owner are enough, which is how responders find planted files and how attackers find misconfigured ones.
 

@@ -10,16 +10,19 @@ Server: `bandit.labs.overthewire.org` · Port: `2220` · Login: `ssh banditN@ban
 | 0 → 1 | Password in `readme` | `cat readme` | `cat` prints a file's contents to the screen |
 | 1 → 2 | Password in a file named `-` | `cat ./-` | A bare `-` means "read from the keyboard"; `./-` makes it a file path |
 | 2 → 3 | Password in a file with spaces in its name (`--spaces in this filename--`) | `cat "./--spaces in this filename--"` | Quotes keep the spaces in one name; `./` stops the leading `--` from being read as an option (`cat -- "<name>"` also works) |
-| 3 → 4 | Password in a hidden file in `inhere` | `ls -la inhere` then `cat inhere/...Hidden file` | `-a` shows files starting with `.`, which plain `ls` hides |
+| 3 → 4 | Password in a hidden file in `inhere` | `ls -la inhere` then `cat "inhere/...Hidden file"` | `-a` shows files starting with `.`, which plain `ls` hides |
+
+**Mistake I learned from:** I tried `read -` on level 1. `read` stores typed input in a variable; it doesn't print files. `cat` is the right tool.
 
 ## Day 17: Levels 4 to 6
 | Level | Goal | Command that solved it | Why it works |
 |---|---|---|---|
-| 4 → 5 | Only human-readable file in `inhere` | | |
-| 5 → 6 | Human-readable, 1033 bytes, not executable | | |
-| 6 → 7 | Somewhere on the server, user bandit7, group bandit6, 33 bytes | | |
+| 4 → 5 | Only human-readable file in `inhere` | `file ./inhere/*` then `cat ./inhere/-file07` | `file` identifies each file's type from its contents; only `-file07` was plain `ASCII text` |
+| 5 → 6 | Human-readable, 1033 bytes, not executable | `find inhere -type f -size 1033c ! -executable` → `inhere/maybehere07/.file2` | Filters by type, exact byte size (`c`) and not executable (`!`), across every subfolder |
+| 6 → 7 | Somewhere on the server, user bandit7, group bandit6, 33 bytes | `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null` | Searches the whole server by owner and size; `2>/dev/null` hides hundreds of "Permission denied" errors |
 
-**My Python version:** [`find_files.py`](day-017-bandit-4-to-6/find_files.py) solved level 5 → 6 on the server with `--size 1033 --not-executable --text`.
+**My Python version:** [`find_files.py`](day-017-bandit-4-to-6/find_files.py) solved level 5 → 6 on the server with `--size 1033 --not-executable --text` and found the same file as `find`: `inhere/maybehere07/.file2`.
 
-
-**Mistake I learned from:** I tried `read -` on level 1. `read` stores typed input in a variable; it doesn't print files. `cat` is the right tool.
+**Mistakes I learned from:**
+- I ran `ssh` from inside the Bandit server instead of from my PC. The prompt (`bandit4@bandit`) and the `127.0.0.1` in the host-key warning showed I was connecting to the same machine, so I answered `no`.
+- My first `bandit6` login failed: I had copied trailing spaces from a padded file. Double-clicking selects exactly one word, which is the safe way to copy a password.
