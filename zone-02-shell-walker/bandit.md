@@ -21,6 +21,16 @@ Server: `bandit.labs.overthewire.org` · Port: `2220` · Login: `ssh banditN@ban
 | 5 → 6 | Human-readable, 1033 bytes, not executable | `find inhere -type f -size 1033c ! -executable` → `inhere/maybehere07/.file2` | Filters by type, exact byte size (`c`) and not executable (`!`), across every subfolder |
 | 6 → 7 | Somewhere on the server, user bandit7, group bandit6, 33 bytes | `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null` | Searches the whole server by owner and size; `2>/dev/null` hides hundreds of "Permission denied" errors |
 
+
+## Day 18: Levels 7 to 9
+| Level | Goal | Command / pipeline | What each stage does |
+|---|---|---|---|
+| 7 → 8 | Password next to the word `millionth` in `data.txt` | `grep millionth data.txt` | `grep` prints only lines containing the word, out of tens of thousands |
+| 8 → 9 | The only line in `data.txt` that appears exactly once | `sort data.txt \| uniq -u` | `sort` puts duplicates side by side; `uniq -u` keeps only lines that aren't repeated |
+| 9 → 10 | A human-readable string after several `=` in a mostly binary file | `strings data.txt \| grep "==="` | `strings` pulls readable text out of binary; `grep` keeps only lines containing `===` |
+
+**Why `sort` before `uniq`:** without `sort`, `uniq -u data.txt | wc -l` returned ___ lines, because `uniq` only compares neighbouring lines. Sorting brings the duplicates together so only the true one-off is left.
+
 **My Python version:** [`find_files.py`](day-017-bandit-4-to-6/find_files.py) solved level 5 → 6 on the server with `--size 1033 --not-executable --text` and found the same file as `find`: `inhere/maybehere07/.file2`.
 
 **Mistakes I learned from:**

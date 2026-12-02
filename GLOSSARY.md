@@ -388,3 +388,9 @@ Every tool, command and function I've learned in Security Quest, with the day I 
 | `yield` / generator | Return results one at a time | Day 17 |
 | `print(..., file=sys.stderr)` | Print to error output | Day 17 |
 | `sys.platform` | Current OS | Day 17 |
+| `wc -l` | Count lines | Day 18 |
+| `sort` | Sort lines | Day 18 |
+| `uniq` | Remove neighbouring duplicates | Day 18 |
+| `uniq -u` | Lines that appear once | Day 18 |
+| Pipeline / stage | Chained commands | Day 18 |
+| `\|` in a Markdown table | Escaped pipe | Day 18 |
