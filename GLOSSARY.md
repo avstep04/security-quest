@@ -394,3 +394,28 @@ Every tool, command and function I've learned in Security Quest, with the day I 
 | `uniq -u` | Lines that appear once | Day 18 |
 | Pipeline / stage | Chained commands | Day 18 |
 | `\|` in a Markdown table | Escaped pipe | Day 18 |
+| `base64 -d` | Decode Base64 (Linux) | Day 19 |
+| `tr` | Translate characters | Day 19 |
+| `<` / `>` | File into command / output to file | Day 19 |
+| `$(command)` | Use a command's output | Day 19 |
+| `pwd` (command) | Print current folder | Day 19 |
+| `cp` | Copy a file | Day 19 |
+| `head -3` | First 3 lines | Day 19 |
+| Hexdump | Bytes shown as hex | Day 19 |
+| `xxd -r` | Reverse a hexdump | Day 19 |
+| `gzip` / `gunzip` | .gz compress / decompress | Day 19 |
+| `bzip2` / `bunzip2` | .bz2 compress / decompress | Day 19 |
+| `tar xf` | Extract a tar archive | Day 19 |
+| Magic bytes | Format ID at the start of a file | Day 19 |
+| `nano` | Terminal text editor | Day 19 |
+| Backend servers | One hostname, several machines | Day 19 |
+| `gzip.decompress()` | Gzip in Python | Day 19 |
+| `bz2.decompress()` | Bzip2 in Python | Day 19 |
+| `tarfile.open(fileobj=...)` | Read tar in Python | Day 19 |
+| `.extractfile().read()` | Read a tar member in memory | Day 19 |
+| `io.BytesIO()` | Bytes as a file | Day 19 |
+| `bytearray()` | Growable bytes | Day 19 |
+| `data[257:262]` | Slice bytes at a position | Day 19 |
+| `RuntimeError` | General error | Day 19 |
+| Tar slip / path traversal | Archive writes outside target | Day 19 |
+| Archive bomb | Archive built to crash tools | Day 19 |
